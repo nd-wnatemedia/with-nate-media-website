@@ -1,41 +1,39 @@
-# With Nate Media — Consulting Website
+# With Nate Media — Product Growth Website
 
-Responsive, static consulting website using With Nate Media brand colors: evergreen **#108E52**, deep violet **#25033D**, navy **#000080**, and near-black surfaces.
+Static, responsive website for With Nate Media's product growth services and proprietary Behaviorproof model. Retains the existing WNM logo, Instrument Serif/DM Sans typography, evergreen #108E52, deep violet #25033D, navy #000080, and dark/light section treatments.
 
 ## Pages
 
-- `index.html` — consulting-led homepage, services overview, industries, client outcomes, how we work, and About
-- `services.html` — strategy and transformation, product engineering, AI/data, fractional leadership, engineering augmentation, and executive advisory
-- `industries.html` — health and wellness, technology and SaaS, professional services, commerce, sports/entertainment, and regulated operations
-- `case-studies.html` — four engagement summaries, with confidential client names withheld
-- `styles.css` — shared responsive design system
-- `logo-mark.svg` — brand mark derived from the user-supplied Illustrator file (SVG vector paths)
+- `index.html` — customer growth problems, Behaviorproof foundation, illustrative customer journeys, services, selected client work, and About.
+- `behaviorproof.html` — the proprietary model, its modeling foundation, and applications across language, engagement, and product decisions.
+- `approach.html` — behavioral questions, focused interventions, and meaningful outcome measurement.
+- `services.html` — Customer Growth Review, Implementation, and Ongoing Growth Partnership.
+- `industries.html` — fit for businesses depending on repeat use, renewal, or repeat purchase.
+- `case-studies.html` — existing approved client stories and engagement-specific results.
+- `styles.css` — existing WNM design system; retained for established page components.
+- `growth.css` — scoped product growth layout and responsive refinements.
+- `site.js` — accessible mobile navigation, example selection, and footer year.
 
-## How to publish
+The site works without JavaScript: navigation remains available and all illustrative examples are readable. JavaScript adds the mobile menu and selectable examples. Primary calls to action retain the existing WNM booking calendar.
 
-1. Visit https://vercel.com/new and import `nd-wnatemedia/with-nate-media-website`.
-2. Choose **Other** for the framework preset. Static HTML does not require a build. Set output directory to `.` if Vercel asks.
-3. Deploy and check the generated preview URL.
-4. In Vercel Project Settings > Domains, add `wnatemedia.com` and `www.wnatemedia.com`.
-5. Set the exact DNS records Vercel provides at your registrar. **Do not replace MX, SPF, DKIM, or other existing email-related DNS records.**
+## Content and evidence
 
-The website has no database and no runtime API requirements. Commits to the production branch will redeploy when the Vercel project is connected.
+The 132K+ count is the owner's supplied number of **client behaviors modeled**, used as the foundation of Behaviorproof's proprietary language and engagement structure. It is not a customer count or a retention uplift metric. The homepage scenarios are labeled as illustrative examples.
 
-## Launch checklist
+Existing LAVA and Vantage Peptides name/logo permissions remain in place. Existing client figures are preserved: LAVA's estimated $3M opportunity is not booked revenue; Vantage's monthly online revenue is engagement-specific. No new client performance figures or software availability claims were introduced.
 
-- [ ] Review the design on the live preview on desktop and mobile.
-- [x] LAVA and Vantage Peptides name, logo, and website-link permissions confirmed by owner. Two other clients remain confidential. Case study outcome figures should be reviewed for final accuracy.
-- [x] Primary booking CTAs link to https://link.roimachine.us/widget/bookings/wnm-get-in-touch (public booking calendar tested for availability).
-- [x] With Nate Media vector brand mark and approved LAVA/Vantage client logos integrated. Optional: swap in the horizontal corporate lockup where appropriate.
-- [ ] Review privacy requirements if forms, analytics, pixels, or cookies are added.
+## Hosting and review
 
-Client stories are summaries rather than direct testimonial quotes. Results are specific to each engagement and not promises of future performance. The estimated $3M Lava.ai opportunity is **not** booked/realized revenue.
+The existing Vercel project serves the root directory as a static site with framework preset Other and no build command. No runtime API, database, dependency installation, or new hosting configuration is required. Production remains on the existing production branch; feature branches and pull requests support review before merge.
 
-No client-owned partnership badges or designations have been attributed to With Nate Media.
+Retain the current `wnatemedia.com` / `www.wnatemedia.com` domains and existing email DNS records. All existing HTML page URLs remain valid. Old service fragment links (`assessment`, `engineering`, `ai`, `leadership`, `coaching`) retain destinations within the revised services page. New pages are included in `sitemap.xml`.
 
-## October 2026 consulting homepage refresh
+## Validation for this refresh
 
-- Reframed the homepage around a strong systems-first point of view and consulting delivery.
-- Alternating editorial sections, service rows, white client logo rail, green strategy assessment panel, and featured brand case studies for visual variety.
-- Services/Industries/Client Results remain separate pages, with working cross-page links and approved client links.
-- All primary CTAs go directly to the 30-minute With Nate Media Get In Touch booking calendar.
+- JavaScript syntax: `node --check site.js`.
+- Patch whitespace: `git diff --check`.
+- Static parsing of all six pages: internal file links, fragment targets, asset references, unique IDs, one H1 per page, canonical metadata, and external-link isolation.
+- Browser review of desktop homepage, Behaviorproof, and services; customer-example switching; navigation and booking destinations.
+- Browser checks of all six pages in narrow frames with 375px usable width: no horizontal overflow, working mobile menu, Escape dismissal, and visible keyboard focus.
+
+The checkout-local `.openai/` and `dist/` directories used for internal preview are excluded from Git; production hosting is unchanged.
