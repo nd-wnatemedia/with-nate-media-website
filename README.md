@@ -5,7 +5,7 @@ Static, responsive website for With Nate Media's product growth services and pro
 ## Pages
 
 - `index.html` — customer growth problems, Behaviorproof foundation, illustrative customer journeys, services, selected client work, and About.
-- `behaviorproof.html` — the proprietary model, its modeling foundation, and applications across language, engagement, and product decisions.
+- Behaviorproof navigation and calls to action link directly to https://behaviorproof.ai/; there is no separate WNM Behaviorproof page.
 - `approach.html` — behavioral questions, focused interventions, and meaningful outcome measurement.
 - `services.html` — Customer Growth Review, Implementation, and Ongoing Growth Partnership.
 - `industries.html` — fit for businesses depending on repeat use, renewal, or repeat purchase.
@@ -32,8 +32,8 @@ Retain the current `wnatemedia.com` / `www.wnatemedia.com` domains and existing 
 
 - JavaScript syntax: `node --check site.js`.
 - Patch whitespace: `git diff --check`.
-- Static parsing of all six pages: internal file links, fragment targets, asset references, unique IDs, one H1 per page, canonical metadata, and external-link isolation.
-- Browser review of desktop homepage, Behaviorproof, and services; customer-example switching; navigation and booking destinations.
-- Browser checks of all six pages in narrow frames with 375px usable width: no horizontal overflow, working mobile menu, Escape dismissal, and visible keyboard focus.
+- Static parsing of all five pages: internal file links, fragment targets, asset references, unique IDs, one H1 per page, canonical metadata, and external-link isolation.
+- Browser review of desktop homepage and services; customer-example switching; navigation and booking destinations.
+- Browser checks of all five pages in narrow frames with 375px usable width: no horizontal overflow, working mobile menu, Escape dismissal, and visible keyboard focus.
 
 The checkout-local `.openai/` and `dist/` directories used for internal preview are excluded from Git; production hosting is unchanged.
